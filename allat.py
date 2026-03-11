@@ -7,4 +7,18 @@ class Allat:
         self.meret = meret_
 
     def __str__(self):
-        return f"{self.nev} {self.faj} {self.eletkor} éves, élőhelye {self.elohely}, mérete {self.meret}"
+        return f"{self.nev} {(self.faj).upper()} {self.eletkor} éves, élőhelye {self.elohely}, mérete {self.meret}"
+    
+class Madar(Allat):
+    def __init__(self, nev_, eletkor_):
+        super().__init__(nev_, "kétéltű", eletkor_, "levegő", "kicsi")
+
+
+class Keteltu(Allat):
+    def __init__(self, nev_, eletkor_):
+        super().__init__(nev_, "kétéltű", eletkor_, "tó", "apró")
+
+
+class Hullo(Allat):
+    def __init__(self, nev_, eletkor_):
+        super().__init__(nev_, "hüllő", eletkor_, "szikla", "kicsi")
